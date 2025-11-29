@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "228761099696",
+    "firebase_url": "https://korei-aesthetic-clinic-default-rtdb.firebaseio.com",
+    "project_id": "korei-aesthetic-clinic",
+    "storage_bucket": "korei-aesthetic-clinic.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:228761099696:android:d5c6eceb6a8653b20e0a75",
+        "android_client_info": {
+          "package_name": "koreiaestheticclinic.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApILdYDSwu4Y90220Cz9zXH49OJ4dSWVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
